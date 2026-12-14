@@ -101,7 +101,11 @@ const burnRimSvg = encodeURIComponent(
 );
 ---
 
-<Layout title={subjectLabel} description={`Watch ${subjectLabel} burn in a fire.`}>
+<Layout
+  title={subjectLabel}
+  description={`Watch ${subjectLabel} burn in a fire.`}
+  ogImage={`/og.png?q=${encodeURIComponent(cleanText)}`}
+>
   <main
     class="stage"
     id="burn-stage"
