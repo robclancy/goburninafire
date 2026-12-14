@@ -99,12 +99,16 @@ const burnRimSvg = encodeURIComponent(
   `</g>` +
   `</svg>`
 );
+const ogSlug =
+  isTwitterHandle && twitterUsername
+    ? `x-${twitterUsername}`
+    : `t-${encodeURIComponent(cleanText)}`;
 ---
 
 <Layout
   title={subjectLabel}
   description={`Watch ${subjectLabel} burn in a fire.`}
-  ogImage={`/og.png?q=${encodeURIComponent(cleanText)}`}
+  ogImage={`/og/${ogSlug}.jpg`}
 >
   <main
     class="stage"
